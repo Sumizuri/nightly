@@ -1,0 +1,46 @@
+{
+  "name": "Sumizuri nightly",
+  "identifier": "com.sumizuri.nightly.source",
+  "subtitle": "Debug builds for testing",
+  "description": "A debug build for testing, which installs beside the real app. Sumizuri is a media viewer for manga, comics, novels and video from sources you add yourself. It comes with no content of its own.",
+  "iconURL": "https://raw.githubusercontent.com/Sumizuri/sumizuri/main/iosApp/Sumizuri/Assets.xcassets/AppIconNightly.appiconset/AppIcon.png",
+  "website": "https://sumizuri.notakari.com",
+  "apps": [
+    {
+      "name": "Debug Sumizuri",
+      "bundleIdentifier": "com.sumizuri.app.debug",
+      "developerName": "Sumizuri",
+      "subtitle": "Debug builds for testing",
+      "localizedDescription": "A debug build for testing, which installs beside the real app. Sumizuri is a media viewer for manga, comics, novels and video from sources you add yourself. It comes with no content of its own.",
+      "iconURL": "https://raw.githubusercontent.com/Sumizuri/sumizuri/main/iosApp/Sumizuri/Assets.xcassets/AppIconNightly.appiconset/AppIcon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.1.42",
+          "marketingVersion": "0.6.1-nightly.42",
+          "buildVersion": "1000000042",
+          "date": "2026-12-29T00:33:43.297Z",
+          "localizedDescription": "Version 0.6.1-nightly.42. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.42",
+          "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.42/Sumizuri-ios-unsigned.ipa",
+          "size": 27902249,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.6.1.42",
+      "versionDate": "2026-12-29T00:33:43.297Z",
+      "versionDescription": "Version 0.6.1-nightly.42. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.42",
+      "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.42/Sumizuri-ios-unsigned.ipa",
+      "size": 27902249,
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Sumizuri uses Face ID to open the app lock.",
+          "NSPhotoLibraryUsageDescription": "Sumizuri reads a picture you choose, such as one for your profile."
+        }
+      }
+    }
+  ],
+  "news": []
+}
