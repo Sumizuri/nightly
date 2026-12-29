@@ -16,21 +16,21 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.6.1.45",
-          "marketingVersion": "0.6.1-nightly.45",
-          "buildVersion": "1000000045",
-          "date": "2026-12-29T07:34:08.017Z",
-          "localizedDescription": "Version 0.6.1-nightly.45. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.45",
-          "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.45/Sumizuri-ios-unsigned.ipa",
-          "size": 30975682,
+          "version": "0.6.1.47",
+          "marketingVersion": "0.6.1-nightly.47",
+          "buildVersion": "1000000047",
+          "date": "2026-12-29T18:56:01.227Z",
+          "localizedDescription": "Version 0.6.1-nightly.47. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.47",
+          "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.47/Sumizuri-ios-unsigned.ipa",
+          "size": 30989135,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.6.1.45",
-      "versionDate": "2026-12-29T07:34:08.017Z",
-      "versionDescription": "Version 0.6.1-nightly.45. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.45",
-      "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.45/Sumizuri-ios-unsigned.ipa",
-      "size": 30975682,
+      "version": "0.6.1.47",
+      "versionDate": "2026-12-29T18:56:01.227Z",
+      "versionDescription": "Version 0.6.1-nightly.47. What changed is on https://github.com/Sumizuri/nightly/releases/tag/0.6.1-nightly.47",
+      "downloadURL": "https://github.com/Sumizuri/nightly/releases/download/0.6.1-nightly.47/Sumizuri-ios-unsigned.ipa",
+      "size": 30989135,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
